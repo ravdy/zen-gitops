@@ -10,7 +10,7 @@ metadata:
   finalizers:
     - resources-finalizer.argocd.argoproj.io
 spec:
-  project: pharma
+  project: pharma-222
 
   source:
     # Replace 'ravdy' with your GitHub username after forking zen-gitops
